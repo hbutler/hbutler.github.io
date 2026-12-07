@@ -2,6 +2,7 @@
 layout: page
 title: Social Causes
 permalink: /socialcauses/
+published: false
 ---
 
 ## Educating Researchers on Oppressive Systems in Scientific Research
